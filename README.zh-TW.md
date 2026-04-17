@@ -79,5 +79,6 @@ openspec init --tools codex
 - `docs/openspec-bdd-tdd-template.md`：OpenSpec + BDD/TDD 流程模板
 - `docs/commit-strategy.md`：搭配 OpenSpec 的 commit 訊息策略
 - `docs/git-branch-strategy.md`：和 OpenSpec change 對齊的 Git 分支策略
+- `docs/how-to-split-spec-into-tasks.md`：將 spec 拆成可執行 tasks 的實用指南
 - `docs/when-to-create-a-spec.md`：判斷何時需要建立 OpenSpec change 的指南
 - `docs/template-checklist.md`：模板檢查清單

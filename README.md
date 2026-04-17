@@ -74,5 +74,6 @@ flowchart TD
 - `docs/openspec-bdd-tdd-template.md`: default OpenSpec + BDD/TDD planning template
 - `docs/commit-strategy.md`: recommended commit message format for OpenSpec-based delivery
 - `docs/git-branch-strategy.md`: recommended branch model aligned with OpenSpec changes
+- `docs/how-to-split-spec-into-tasks.md`: practical guide for turning specs into executable tasks
 - `docs/when-to-create-a-spec.md`: decision guide for when a change should become an OpenSpec spec
 - `docs/template-checklist.md`: minimum checklist before reusing this template in another repository

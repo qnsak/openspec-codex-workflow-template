@@ -36,3 +36,5 @@ dist/
 build/
 out/
 
+# Local drafts
+articles/
